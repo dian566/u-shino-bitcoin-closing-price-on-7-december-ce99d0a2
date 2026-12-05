@@ -1,0 +1,4 @@
+# Local bookkeeping for the make.fun bundle — not part of the entry.
+*-bundle.tar.gz
+*-muse-usage.jsonl
+prompt-file.txt
